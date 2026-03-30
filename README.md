@@ -1,0 +1,1 @@
+A GameCube DSP processor plugin for Binary Ninja! Generated using [chipi](https://github.com/ioncodes/chipi).
